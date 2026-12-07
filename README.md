@@ -2,7 +2,7 @@
 ## Project Akhir Data Wrangling Semester Gasal 2025/2026 S1 Sains Data Universitas Negeri Surabaya
 
 ### **1. Deskripsi Project:**
-Project ini melakukan proses data wrangling terhadap beberapa dataset (PDF dan CSV) yang berkaitan dengan kasus HIV/AIDS serta faktor sosial ekonomi di Indonesia tahun 2024. Proses meliputi scraping PDF, data cleaning, integrasi dataset, dan eksplorasi sederhana.
+Project ini melakukan proses data wrangling terhadap beberapa dataset (PDF dan CSV) yang berkaitan dengan kasus HIV/AIDS serta faktor sosial ekonomi di Indonesia tahun 2024. Proses ini meliputi scraping PDF, data cleaning, integrasi dataset, dan eksplorasi sederhana.
 
 ### **2. Fitur:**
 - Melakukan scraping pada data HIV/AIDS dari file PDF menggunakan PyMuPDF.
