@@ -5,7 +5,7 @@
 Project ini melakukan proses data wrangling terhadap beberapa dataset (PDF dan CSV) yang berkaitan dengan kasus HIV/AIDS serta faktor sosial ekonomi di Indonesia tahun 2024. Proses meliputi scraping PDF, data cleaning, integrasi dataset, dan eksplorasi sederhana.
 
 ### **2. Fitur:**
-- Melakukan scraping data HIV/AIDS dari file PDF menggunakan PyMuPDF.
+- Melakukan scraping pada data HIV/AIDS dari file PDF menggunakan PyMuPDF.
 - Mengekstrak tabel PDF dengan pdfplumber & Tabula-py
 - Menggabungkan dataset sosial-ekonomi dari berbagai sumber:
     1. Data jumlah kasus HIV & AIDS di Indonesia tahun 2024 >> https://kemkes.go.id/id/profil-kesehatan-indonesia-2024
